@@ -1,0 +1,339 @@
+[
+ {
+  "slug": "flipkart-seller-account-setup",
+  "title": "Flipkart Seller Account Setup",
+  "category": "account-setup",
+  "platform": "Flipkart",
+  "icon": "storefront",
+  "delivery": "2-3 working days",
+  "description": "We create and complete your Flipkart seller account: registration, business details, bank and pickup address, so you are ready to list.",
+  "long_description": "Registering on Flipkart Seller Hub needs the right documents in the right format. We guide you step by step, fill the forms correctly, handle the verification steps and make sure your account is ready to start listing products.",
+  "includes": [
+   "Seller Hub registration and profile",
+   "Business, bank and pickup address setup",
+   "Document upload and verification support",
+   "Shipping and payment settings check",
+   "Quick walkthrough of the seller panel"
+  ],
+  "needs": [
+   "GST number (or your GST registration request)",
+   "PAN card",
+   "Cancelled cheque or bank passbook",
+   "Mobile number and email you can access",
+   "Address proof"
+  ],
+  "faq": [
+   [
+    "Do I need GST to sell on Flipkart?",
+    "For most product categories Flipkart asks for a GST number. A few categories have different rules, so we check this for your category before starting."
+   ],
+   [
+    "How do I pay?",
+    "After you send the request we confirm the price and scope on WhatsApp. Work starts after the agreed payment. We never ask for your marketplace password to be shared publicly."
+   ],
+   [
+    "How long does it take?",
+    "The delivery time shown on this page is an estimate. Marketplace verification can take extra time on their side, and we keep you updated."
+   ]
+  ],
+  "tag": "Popular",
+  "sort_order": 10,
+  "featured": true,
+  "seo_title": "Flipkart Seller Account Setup Service in India | GCI India",
+  "seo_desc": "Get your Flipkart seller account created and verified with expert help. Documents, bank, pickup address and panel walkthrough. Request a quote.",
+  "price": 0,
+  "price_note": "",
+  "thumbnail_url": ""
+ },
+ {
+  "slug": "amazon-seller-account-setup",
+  "title": "Amazon Seller Account Setup",
+  "category": "account-setup",
+  "platform": "Amazon",
+  "icon": "shopping_bag",
+  "delivery": "2-4 working days",
+  "description": "Complete Amazon Seller Central registration and identity verification, with your tax, bank and storefront details filled correctly.",
+  "long_description": "Amazon verification checks your identity, address, bank and tax details closely, and small mistakes cause delays. We prepare the details, guide the verification steps and set up your storefront basics so you can start listing.",
+  "includes": [
+   "Seller Central registration",
+   "Identity, tax and bank detail setup",
+   "Verification call/document guidance",
+   "Storefront name and basic settings",
+   "Fulfilment option (FBA / self-ship) guidance"
+  ],
+  "needs": [
+   "GST number (or your GST registration request)",
+   "PAN card",
+   "Aadhaar / ID proof of the owner",
+   "Bank account details",
+   "Mobile number and email you can access"
+  ],
+  "faq": [
+   [
+    "Can I sell without a brand?",
+    "Yes, you can sell unbranded and many branded products. Some categories need approval. We check what your category needs before we start."
+   ],
+   [
+    "How do I pay?",
+    "After you send the request we confirm the price and scope on WhatsApp. Work starts after the agreed payment. We never ask for your marketplace password to be shared publicly."
+   ],
+   [
+    "How long does it take?",
+    "The delivery time shown on this page is an estimate. Marketplace verification can take extra time on their side, and we keep you updated."
+   ]
+  ],
+  "tag": "Popular",
+  "sort_order": 20,
+  "featured": true,
+  "seo_title": "Amazon Seller Account Setup Service in India | GCI India",
+  "seo_desc": "Professional help to register and verify your Amazon seller account. Tax, bank and storefront setup done correctly. Request a quote.",
+  "price": 0,
+  "price_note": "",
+  "thumbnail_url": ""
+ },
+ {
+  "slug": "meesho-seller-account-setup",
+  "title": "Meesho Seller Account Setup",
+  "category": "account-setup",
+  "platform": "Meesho",
+  "icon": "local_mall",
+  "delivery": "1-2 working days",
+  "description": "Start selling on Meesho quickly: supplier panel registration, bank details, pickup address and first-day guidance.",
+  "long_description": "Meesho is popular with new sellers because onboarding is simple, but the details still have to be right. We register your supplier account, add bank and pickup details and explain how orders, returns and payments work.",
+  "includes": [
+   "Meesho supplier panel registration",
+   "Bank and pickup address setup",
+   "Basic panel and order-flow walkthrough",
+   "Pricing and shipping basics for new sellers"
+  ],
+  "needs": [
+   "GST number (or your GST registration request)",
+   "PAN card",
+   "Bank account details",
+   "Mobile number you can access"
+  ],
+  "faq": [
+   [
+    "How do I pay?",
+    "After you send the request we confirm the price and scope on WhatsApp. Work starts after the agreed payment. We never ask for your marketplace password to be shared publicly."
+   ],
+   [
+    "How long does it take?",
+    "The delivery time shown on this page is an estimate. Marketplace verification can take extra time on their side, and we keep you updated."
+   ]
+  ],
+  "tag": "New",
+  "sort_order": 30,
+  "featured": true,
+  "seo_title": "Meesho Seller Account Setup Service | GCI India",
+  "seo_desc": "Get your Meesho supplier account created and ready to sell. Registration, bank and pickup setup with a panel walkthrough.",
+  "price": 0,
+  "price_note": "",
+  "thumbnail_url": ""
+ },
+ {
+  "slug": "gst-registration-for-online-sellers",
+  "title": "GST Registration for Online Sellers",
+  "category": "gst",
+  "platform": "GST & Registration",
+  "icon": "receipt_long",
+  "delivery": "3-7 working days",
+  "description": "GST registration support for Meesho, Amazon and Flipkart sellers. We prepare and file the application and follow up until you get the GSTIN.",
+  "long_description": "Selling on marketplaces usually needs a GSTIN. We prepare your application, check documents and track the status on the GST portal. This is a filing-assistance service. For tax advice about your own case, please also consult your CA.",
+  "includes": [
+   "Document check and application filing",
+   "Registration status follow-up",
+   "Guidance on using GSTIN on marketplaces",
+   "Basic tips on invoices and returns for sellers"
+  ],
+  "needs": [
+   "PAN card",
+   "Aadhaar of the owner",
+   "Passport-size photo",
+   "Address proof of the business place",
+   "Bank account proof",
+   "Mobile number and email linked to the applicant"
+  ],
+  "faq": [
+   [
+    "Is GST compulsory for every online seller?",
+    "It depends on what you sell, where you sell and your turnover. Many marketplaces ask for GST for most categories. We tell you what applies to you before you pay."
+   ],
+   [
+    "Do you give tax or legal advice?",
+    "No. We help with the registration process. For tax planning and legal questions, please consult a Chartered Accountant."
+   ],
+   [
+    "How do I pay?",
+    "After you send the request we confirm the price and scope on WhatsApp. Work starts after the agreed payment. We never ask for your marketplace password to be shared publicly."
+   ]
+  ],
+  "tag": "Popular",
+  "sort_order": 40,
+  "featured": true,
+  "seo_title": "GST Registration for Online Sellers (Meesho, Amazon, Flipkart) | GCI India",
+  "seo_desc": "GST registration filing support for online sellers on Meesho, Amazon and Flipkart. Document check, application and follow-up.",
+  "price": 0,
+  "price_note": "",
+  "thumbnail_url": ""
+ },
+ {
+  "slug": "flipkart-product-listing",
+  "title": "Flipkart Product Listing & Catalogue",
+  "category": "listing",
+  "platform": "Flipkart",
+  "icon": "inventory_2",
+  "delivery": "1-3 working days",
+  "description": "Professional product listings on Flipkart: title, bullet points, description, attributes and category mapping, done in bulk if needed.",
+  "long_description": "A good listing helps customers find and trust your product. We write search-friendly titles and descriptions, fill the attributes correctly and map the right category so your listing is approved faster.",
+  "includes": [
+   "Category and attribute mapping",
+   "Search-friendly titles and descriptions",
+   "Pricing and stock entry",
+   "Bulk upload for many products",
+   "Listing quality check"
+  ],
+  "needs": [
+   "Product details and photos",
+   "MRP, selling price and stock",
+   "Brand/GST details where needed"
+  ],
+  "faq": [
+   [
+    "How do I pay?",
+    "After you send the request we confirm the price and scope on WhatsApp. Work starts after the agreed payment. We never ask for your marketplace password to be shared publicly."
+   ],
+   [
+    "How long does it take?",
+    "The delivery time shown on this page is an estimate. Marketplace verification can take extra time on their side, and we keep you updated."
+   ]
+  ],
+  "tag": "",
+  "sort_order": 50,
+  "featured": false,
+  "seo_title": "Flipkart Product Listing Service | GCI India",
+  "seo_desc": "Expert Flipkart product listing and catalogue service: titles, descriptions, attributes and bulk upload.",
+  "price": 0,
+  "price_note": "",
+  "thumbnail_url": ""
+ },
+ {
+  "slug": "amazon-product-listing",
+  "title": "Amazon Product Listing & Catalogue",
+  "category": "listing",
+  "platform": "Amazon",
+  "icon": "inventory",
+  "delivery": "1-3 working days",
+  "description": "Complete Amazon listings with optimised titles, bullet points, keywords and attributes, one product or hundreds.",
+  "long_description": "Amazon listings need the right keywords, clean attributes and correct category rules. We prepare your listings so they are easier to find and less likely to be rejected.",
+  "includes": [
+   "Title, bullet points and description writing",
+   "Keyword and attribute entry",
+   "Category rule and approval check",
+   "Variation setup (size/colour)",
+   "Bulk upload for many products"
+  ],
+  "needs": [
+   "Product details and photos",
+   "MRP, selling price and stock",
+   "Brand/GST details where needed"
+  ],
+  "faq": [
+   [
+    "How do I pay?",
+    "After you send the request we confirm the price and scope on WhatsApp. Work starts after the agreed payment. We never ask for your marketplace password to be shared publicly."
+   ],
+   [
+    "How long does it take?",
+    "The delivery time shown on this page is an estimate. Marketplace verification can take extra time on their side, and we keep you updated."
+   ]
+  ],
+  "tag": "",
+  "sort_order": 60,
+  "featured": false,
+  "seo_title": "Amazon Product Listing Service in India | GCI India",
+  "seo_desc": "Amazon product listing and catalogue service with optimised titles, bullet points, keywords and variations.",
+  "price": 0,
+  "price_note": "",
+  "thumbnail_url": ""
+ },
+ {
+  "slug": "meesho-catalogue-listing",
+  "title": "Meesho Catalogue Upload",
+  "category": "listing",
+  "platform": "Meesho",
+  "icon": "view_list",
+  "delivery": "1-2 working days",
+  "description": "Fast Meesho catalogue upload with correct categories, sizes, pricing and clean product details.",
+  "long_description": "Meesho catalogues need proper sizes, weights and pricing to avoid returns and rejections. We upload your products neatly so they go live quickly.",
+  "includes": [
+   "Catalogue creation and upload",
+   "Size, weight and pricing setup",
+   "Category and attribute check",
+   "Bulk upload for many designs"
+  ],
+  "needs": [
+   "Product photos",
+   "Cost/selling price and stock",
+   "Size and weight details"
+  ],
+  "faq": [
+   [
+    "How do I pay?",
+    "After you send the request we confirm the price and scope on WhatsApp. Work starts after the agreed payment. We never ask for your marketplace password to be shared publicly."
+   ],
+   [
+    "How long does it take?",
+    "The delivery time shown on this page is an estimate. Marketplace verification can take extra time on their side, and we keep you updated."
+   ]
+  ],
+  "tag": "",
+  "sort_order": 70,
+  "featured": false,
+  "seo_title": "Meesho Catalogue Upload Service | GCI India",
+  "seo_desc": "Get your Meesho catalogue uploaded quickly and correctly: sizes, pricing, categories and bulk upload.",
+  "price": 0,
+  "price_note": "",
+  "thumbnail_url": ""
+ },
+ {
+  "slug": "product-image-and-infographic-design",
+  "title": "Product Image & Infographic Creation",
+  "category": "images",
+  "platform": "All marketplaces",
+  "icon": "image",
+  "delivery": "2-4 working days",
+  "description": "Clean marketplace-ready product images and infographics: white background, feature callouts and lifestyle-style layouts.",
+  "long_description": "Strong images improve clicks and trust. We prepare marketplace-compliant main images and infographic images that explain size, features and benefits clearly. Final image count and style are agreed before we start.",
+  "includes": [
+   "White-background main images",
+   "Infographic images with features and sizes",
+   "Background clean-up and colour correction",
+   "Marketplace size and format compliance",
+   "Source files on request"
+  ],
+  "needs": [
+   "Original product photos (any phone camera is fine)",
+   "Product features and size details",
+   "Your brand logo (optional)"
+  ],
+  "faq": [
+   [
+    "How many images do I get?",
+    "It depends on the package we agree on. Tell us how many products and images you need and we will send a quote."
+   ],
+   [
+    "How do I pay?",
+    "After you send the request we confirm the price and scope on WhatsApp. Work starts after the agreed payment. We never ask for your marketplace password to be shared publicly."
+   ]
+  ],
+  "tag": "Popular",
+  "sort_order": 80,
+  "featured": true,
+  "seo_title": "Product Image & Infographic Design for Amazon, Flipkart, Meesho | GCI India",
+  "seo_desc": "Marketplace-ready product images and infographics for Amazon, Flipkart and Meesho. White background, callouts and clean design.",
+  "price": 0,
+  "price_note": "",
+  "thumbnail_url": ""
+ }
+]

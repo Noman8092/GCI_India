@@ -1,0 +1,22 @@
+{
+ "siteUrl": "https://gciindia.com",
+ "name": "GCI India",
+ "legalName": "Global Computer Institute",
+ "founder": "Prof. Raza",
+ "phone": "+919932295992",
+ "whatsapp": "+919932295992",
+ "email": "gciindia@gmail.com",
+ "logo": "/assets/icon-512.png",
+ "ogImage": "/assets/og-image.png",
+ "address": {
+  "streetAddress": "Izzatnagar, Road No 7, Nainital Road",
+  "addressLocality": "Bareilly",
+  "addressRegion": "Uttar Pradesh",
+  "postalCode": "243122",
+  "addressCountry": "IN"
+ },
+ "sameAs": [],
+ "googleSiteVerification": "",
+ "bingSiteVerification": "",
+ "ga4MeasurementId": ""
+}

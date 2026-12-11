@@ -1,0 +1,218 @@
+{
+ "redirects": [
+  {
+   "source": "/free",
+   "destination": "/free-courses/",
+   "permanent": true
+  },
+  {
+   "source": "/courses/all",
+   "destination": "/courses/",
+   "permanent": true
+  },
+  {
+   "source": "/home",
+   "destination": "/",
+   "permanent": true
+  }
+ ],
+ "rewrites": [
+  {
+   "source": "/my-admission/",
+   "destination": "/app.html"
+  },
+  {
+   "source": "/my-admission",
+   "destination": "/app.html"
+  },
+  {
+   "source": "/pdf/:slug",
+   "destination": "/app.html"
+  },
+  {
+   "source": "/pdf/:slug/",
+   "destination": "/app.html"
+  },
+  {
+   "source": "/service/:slug",
+   "destination": "/app.html"
+  },
+  {
+   "source": "/service/:slug/",
+   "destination": "/app.html"
+  },
+  {
+   "source": "/admin",
+   "destination": "/app.html"
+  },
+  {
+   "source": "/admin/:path*",
+   "destination": "/app.html"
+  },
+  {
+   "source": "/dashboard",
+   "destination": "/app.html"
+  },
+  {
+   "source": "/profile",
+   "destination": "/app.html"
+  },
+  {
+   "source": "/login",
+   "destination": "/app.html"
+  },
+  {
+   "source": "/signup",
+   "destination": "/app.html"
+  },
+  {
+   "source": "/forgot",
+   "destination": "/app.html"
+  },
+  {
+   "source": "/reset",
+   "destination": "/app.html"
+  },
+  {
+   "source": "/complete",
+   "destination": "/app.html"
+  },
+  {
+   "source": "/cart",
+   "destination": "/app.html"
+  },
+  {
+   "source": "/learn/:path*",
+   "destination": "/app.html"
+  },
+  {
+   "source": "/certificate/:path*",
+   "destination": "/app.html"
+  },
+  {
+   "source": "/mock-tests",
+   "destination": "/app.html"
+  },
+  {
+   "source": "/mock-tests/",
+   "destination": "/app.html"
+  },
+  {
+   "source": "/my-awards",
+   "destination": "/app.html"
+  },
+  {
+   "source": "/my-awards/",
+   "destination": "/app.html"
+  },
+  {
+   "source": "/mock-test/:path*",
+   "destination": "/app.html"
+  },
+  {
+   "source": "/support",
+   "destination": "/app.html"
+  },
+  {
+   "source": "/support/",
+   "destination": "/app.html"
+  },
+  {
+   "source": "/admin/support/:path*",
+   "destination": "/app.html"
+  },
+  {
+   "source": "/my-batch",
+   "destination": "/app.html"
+  },
+  {
+   "source": "/my-batch/",
+   "destination": "/app.html"
+  },
+  {
+   "source": "/my-courses",
+   "destination": "/app.html"
+  },
+  {
+   "source": "/my-courses/",
+   "destination": "/app.html"
+  },
+  {
+   "source": "/my-certificates",
+   "destination": "/app.html"
+  },
+  {
+   "source": "/my-certificates/",
+   "destination": "/app.html"
+  },
+  {
+   "source": "/my-fees",
+   "destination": "/app.html"
+  },
+  {
+   "source": "/my-fees/",
+   "destination": "/app.html"
+  },
+  {
+   "source": "/my-downloads",
+   "destination": "/app.html"
+  },
+  {
+   "source": "/my-downloads/",
+   "destination": "/app.html"
+  },
+  {
+   "source": "/my-internship",
+   "destination": "/app.html"
+  },
+  {
+   "source": "/my-internship/",
+   "destination": "/app.html"
+  },
+  {
+   "source": "/center",
+   "destination": "/app.html"
+  },
+  {
+   "source": "/center/:path*",
+   "destination": "/app.html"
+  }
+ ],
+ "headers": [
+  {
+   "source": "/(.*)",
+   "headers": [
+    {
+     "key": "X-Content-Type-Options",
+     "value": "nosniff"
+    },
+    {
+     "key": "X-Frame-Options",
+     "value": "SAMEORIGIN"
+    },
+    {
+     "key": "Referrer-Policy",
+     "value": "strict-origin-when-cross-origin"
+    }
+   ]
+  },
+  {
+   "source": "/assets/(.*)",
+   "headers": [
+    {
+     "key": "Cache-Control",
+     "value": "public, max-age=31536000, immutable"
+    }
+   ]
+  },
+  {
+   "source": "/app.html",
+   "headers": [
+    {
+     "key": "X-Robots-Tag",
+     "value": "noindex, nofollow"
+    }
+   ]
+  }
+ ]
+}

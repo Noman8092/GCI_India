@@ -1,0 +1,27 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Disallow: /center
+Disallow: /dashboard
+Disallow: /profile
+Disallow: /learn/
+Disallow: /certificate/
+Disallow: /cart
+Disallow: /login
+Disallow: /signup
+Disallow: /forgot
+Disallow: /reset
+Disallow: /complete
+Disallow: /my-admission
+Disallow: /mock-test
+Disallow: /mock-tests
+Disallow: /my-awards
+Disallow: /support
+Disallow: /my-batch
+Disallow: /my-courses
+Disallow: /my-certificates
+Disallow: /my-fees
+Disallow: /my-downloads
+Disallow: /my-internship
+
+Sitemap: https://gciindia.com/sitemap.xml

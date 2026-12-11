@@ -1,0 +1,126 @@
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Lora:ital,wght@0,400;0,500;0,600;1,400;1,500;1,600&family=Playfair+Display:wght@600;700;800&family=Inter:wght@400;500;600;700;800&display=swap');
+
+/* ============ GCI documents: Application Form (A4 portrait 794x1123), Student ID (800x504), Certificate (A4 landscape 1123x794) ============ */
+.gd { position: relative; overflow: hidden; background: #fff; color: #0f1f45; font-family: Inter, system-ui, sans-serif; box-sizing: border-box; -webkit-print-color-adjust: exact; print-color-adjust: exact; text-align: left; }
+.gd *, .gd *::before, .gd *::after { box-sizing: border-box; }
+.gd svg { display: block; }
+.gd-abs { position: absolute; }
+.gd-bg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.gd-script { font-family: 'Great Vibes', 'Segoe Script', cursive; font-weight: 400; }
+.gd-serif { font-family: 'Playfair Display', Georgia, serif; }
+.gd-lora { font-family: 'Lora', Georgia, serif; }
+
+/* ---- logo ---- */
+.gd-logo { position: absolute; }
+.gd-logo.row { display: flex; align-items: center; gap: 10px; }
+.gd-logo .top { display: flex; align-items: flex-end; gap: 8px; }
+.gd-logo .mark { flex: none; display: block; }
+.gd-logo .gci { font-family: Poppins, Inter, sans-serif; font-weight: 800; color: #1d3f9f; line-height: .9; letter-spacing: -.02em; }
+.gd-logo .nm { font-family: Poppins, Inter, sans-serif; font-weight: 700; color: #0f2a6b; line-height: 1.05; }
+.gd-logo .tg { font-family: 'Lora', Georgia, serif; font-style: italic; font-weight: 500; color: #1d3f9f; display: flex; align-items: center; gap: 8px; }
+.gd-logo .tg::before, .gd-logo .tg::after { content: ""; height: 1.5px; background: #1d3f9f; flex: 1; min-width: 14px; }
+
+/* ================= CERTIFICATE ================= */
+.gd-cert { width: 1123px; height: 794px; background: radial-gradient(ellipse at 50% 45%, #ffffff 0%, #f3f7ff 60%, #e9f0ff 100%); }
+.gd-cert .guil { position: absolute; inset: 0; opacity: .55; background:
+  repeating-radial-gradient(circle at 20% 110%, transparent 0 9px, rgba(70,110,200,.10) 9px 10px),
+  repeating-radial-gradient(circle at 85% -10%, transparent 0 9px, rgba(70,110,200,.08) 9px 10px); }
+.gd-cert .feat { position: absolute; top: 20px; left: 430px; width: 470px; height: 86px; display: flex; }
+.gd-cert .feat div { flex: 1; text-align: center; border-left: 2px solid #12307f; padding-top: 2px; font-family: 'Lora', Georgia, serif; font-size: 17px; line-height: 1.15; color: #12307f; font-weight: 500; }
+.gd-cert .feat div:first-child { border-left: 0; }
+.gd-cert .feat svg { margin: 0 auto 4px; }
+.gd-cert .addr { position: absolute; left: 930px; top: 14px; width: 175px; color: #fff; font-family: 'Lora', Georgia, serif; font-size: 13.5px; line-height: 1.3; }
+.gd-cert .addr div { display: flex; gap: 8px; align-items: flex-start; margin-bottom: 8px; }
+.gd-cert .banner { position: absolute; left: 241px; top: 139px; width: 670px; height: 84px; }
+.gd-cert .banner span { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: #fff; font-family: 'Playfair Display', Georgia, serif; font-weight: 700; font-size: 35px; letter-spacing: .01em; padding-bottom: 2px; white-space: nowrap; }
+.gd-cert .photo { position: absolute; left: 39px; top: 178px; width: 189px; height: 222px; border-radius: 14px; border: 3px solid #d4a63a; padding: 3px; background: #fff; box-shadow: 0 3px 8px rgba(0,0,0,.15); }
+.gd-cert .photo .ph { width: 100%; height: 100%; border-radius: 9px; background: #1ea7ec center/cover no-repeat; }
+.gd-cert .photo .ph.empty { display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,.85); font-size: 13px; text-align: center; padding: 8px; }
+.gd-cert .certify { position: absolute; left: 241px; width: 670px; top: 220px; text-align: center; font-family: 'Lora', Georgia, serif; font-style: italic; font-size: 25px; color: #0f1f45; font-weight: 500; }
+.gd-cert .stu { position: absolute; left: 241px; width: 670px; top: 254px; height: 74px; display: flex; align-items: center; justify-content: center; text-align: center; color: #12307f; line-height: 1; white-space: nowrap; }
+.gd-cert .div { position: absolute; left: 275px; width: 600px; top: 332px; height: 14px; }
+.gd-cert .forc { position: absolute; left: 241px; width: 670px; top: 348px; text-align: center; font-family: 'Lora', Georgia, serif; font-style: italic; font-size: 24px; color: #0f1f45; font-weight: 500; }
+.gd-cert .cbanner { position: absolute; left: 236px; top: 382px; width: 680px; height: 64px; }
+.gd-cert .cbanner span { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; text-align: center; color: #fff; font-family: 'Playfair Display', Georgia, serif; font-weight: 700; letter-spacing: .01em; line-height: 1.15; padding: 0 58px; overflow: hidden; }
+.gd-cert .para { position: absolute; left: 130px; width: 863px; top: 454px; text-align: center; font-family: 'Lora', Georgia, serif; font-style: italic; font-size: 17.5px; line-height: 1.32; color: #0f1f45; font-weight: 500; }
+.gd-cert .strip { position: absolute; left: 36px; top: 520px; width: 1051px; height: 64px; border: 2px solid #d4a63a; border-radius: 14px; background: linear-gradient(#fff6e3, #fdeccb); display: flex; align-items: center; }
+.gd-cert .strip .c { flex: 1; display: flex; align-items: center; gap: 12px; padding-left: 26px; border-left: 2px solid #d4a63a; height: 44px; font-family: 'Lora', Georgia, serif; }
+.gd-cert .strip .c:first-child { border-left: 0; }
+.gd-cert .strip .c small { display: block; font-size: 15px; color: #0f1f45; line-height: 1.1; font-weight: 500; }
+.gd-cert .strip .c b { display: block; font-size: 20px; color: #12307f; line-height: 1.2; font-weight: 600; white-space: nowrap; }
+.gd-cert .qr { position: absolute; left: 111px; top: 598px; width: 126px; height: 126px; border: 3px solid #d4a63a; border-radius: 10px; background: #fff; padding: 5px; }
+.gd-cert .qrl { position: absolute; left: 100px; top: 708px; width: 148px; height: 26px; border-radius: 13px; background: #12307f; color: #fff; text-align: center; font-family: 'Lora', Georgia, serif; font-size: 15px; line-height: 26px; font-weight: 500; }
+.gd-cert .stamp { position: absolute; left: 477px; top: 580px; width: 160px; height: 160px; }
+.gd-cert .sig { position: absolute; left: 770px; top: 594px; width: 250px; text-align: center; }
+.gd-cert .sig .s { font-size: 56px; line-height: 64px; color: #12307f; height: 66px; white-space: nowrap; }
+.gd-cert .sig .ln { height: 2px; background: #d4a63a; margin: 2px 0 6px; }
+.gd-cert .sig b { display: block; font-family: 'Lora', Georgia, serif; font-size: 20px; color: #0f1f45; font-weight: 600; }
+.gd-cert .sig span { display: block; font-family: 'Lora', Georgia, serif; font-size: 17px; color: #0f1f45; margin-top: 2px; }
+.gd-cert .foot { position: absolute; left: 0; width: 1123px; top: 742px; height: 52px; display: flex; align-items: center; justify-content: center; gap: 24px; color: #fff; font-family: 'Lora', Georgia, serif; font-size: 21px; font-weight: 500; }
+.gd-cert .foot i { width: 2px; height: 36px; background: #d4a63a; display: block; }
+.gd-cert .foot span { display: flex; align-items: center; gap: 14px; }
+.gd-cert .seal { position: absolute; left: 908px; top: 160px; width: 224px; height: 262px; }
+
+/* ================= APPLICATION FORM ================= */
+.gd-form { width: 794px; height: 1123px; background: linear-gradient(#fff, #f7faff); }
+.gd-form .skills { position: absolute; right: 30px; top: 22px; color: #fff; font-weight: 600; font-size: 14.5px; letter-spacing: .01em; }
+.gd-form .web { position: absolute; right: 36px; top: 104px; display: flex; align-items: center; gap: 8px; color: #12307f; font-weight: 600; font-size: 14px; }
+.gd-form .title { position: absolute; left: 88px; top: 198px; width: 618px; height: 42px; border-radius: 21px; background: linear-gradient(#17398f, #0b2a6f); color: #fff; text-align: center; line-height: 42px; font-weight: 800; font-size: 24px; letter-spacing: .01em; }
+.gd-form .appno { position: absolute; left: 46px; top: 258px; right: 46px; display: flex; justify-content: space-between; align-items: center; font-size: 15px; font-weight: 600; color: #0f1f45; }
+.gd-form .appno .box { display: inline-block; background: #cfe5fb; color: #12307f; font-weight: 700; font-size: 20px; padding: 3px 24px; border-radius: 5px; margin-left: 8px; }
+.gd-form .sh { position: absolute; left: 46px; height: 32px; padding: 0 28px 0 12px; display: flex; align-items: center; gap: 8px; background: linear-gradient(#17398f, #0b2a6f); color: #fff; font-weight: 600; font-size: 16.5px; clip-path: polygon(0 0, calc(100% - 22px) 0, 100% 100%, 0 100%); border-radius: 6px 0 0 0; }
+.gd-form .tb { position: absolute; left: 46px; border: 1.5px solid #12307f; background: rgba(255,255,255,.85); }
+.gd-form .r { display: flex; border-top: 1px solid #5e79b8; min-height: 36px; align-items: stretch; }
+.gd-form .r:first-child { border-top: 0; }
+.gd-form .r .k { width: 184px; flex: none; white-space: nowrap; padding: 0 12px; display: flex; align-items: center; font-size: 15px; font-weight: 500; color: #0f1f45; border-right: 1px solid #5e79b8; background: rgba(224,236,252,.45); }
+.gd-form .r .v { flex: 1; padding: 5px 12px; display: flex; align-items: center; font-size: 16.5px; font-weight: 500; color: #0b1634; flex-wrap: wrap; gap: 4px 28px; line-height: 1.3; }
+.gd-form .rad { display: inline-flex; align-items: center; gap: 8px; font-size: 15.5px; font-weight: 500; }
+.gd-form .rad i { width: 17px; height: 17px; border-radius: 50%; border: 1.8px solid #12307f; display: inline-block; position: relative; background: #fff; }
+.gd-form .rad.on i::after { content: ""; position: absolute; inset: 2.5px; border-radius: 50%; background: #12307f; }
+.gd-form .pic { position: absolute; left: 598px; top: 300px; width: 150px; height: 200px; border: 2px solid #12307f; background: #1ea7ec center/cover no-repeat; display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,.9); font-size: 13px; text-align: center; padding: 8px; }
+.gd-form .decl { position: absolute; left: 46px; width: 702px; top: 934px; border: 1.5px solid #12307f; background: rgba(255,255,255,.85); }
+.gd-form .decl p { margin: 0; padding: 10px 16px 8px; font-size: 14.5px; line-height: 1.45; color: #0b1634; }
+.gd-form .decl .sg { display: flex; border-top: 1px solid #5e79b8; height: 40px; align-items: center; font-size: 14.5px; font-weight: 500; }
+.gd-form .decl .sg .a { flex: 1; display: flex; align-items: center; gap: 8px; padding-left: 12px; border-right: 1px solid #5e79b8; height: 100%; }
+.gd-form .decl .sg .a .s { font-size: 30px; color: #12307f; line-height: 1; }
+.gd-form .decl .sg .b { width: 205px; padding-left: 12px; font-weight: 600; }
+.gd-form .office { position: absolute; left: 46px; width: 702px; top: 1026px; height: 50px; white-space: nowrap; border: 1.5px solid #9ec3ee; background: #dbeafc; border-radius: 6px; display: flex; align-items: center; padding: 0 12px; font-size: 13px; gap: 12px; color: #0f1f45; }
+.gd-form .office .t { font-weight: 700; color: #12307f; line-height: 1.05; white-space: nowrap; }
+.gd-form .office .ln { display: inline-block; width: 84px; border-bottom: 1px solid #12307f; height: 12px; vertical-align: bottom; margin-left: 4px; text-align: center; font-size: 12.5px; line-height: 12px; }
+.gd-form .stt { display: inline-flex; align-items: center; gap: 6px; padding: 3px 12px 3px 8px; border-radius: 6px; font-weight: 700; font-size: 14px; color: #fff; }
+.gd-form .stt.ok { background: #1f9d55; } .gd-form .stt.pe { background: #d98a0b; } .gd-form .stt.no { background: #c0392b; }
+.gd-form .foot { position: absolute; left: 0; right: 0; top: 1085px; height: 38px; display: flex; align-items: center; justify-content: center; gap: 22px; color: #fff; font-size: 14px; font-weight: 500; }
+.gd-form .foot i { width: 1.5px; height: 20px; background: rgba(255,255,255,.7); display: block; }
+.gd-form .foot span { display: flex; align-items: center; gap: 8px; }
+
+/* ================= STUDENT ID CARD ================= */
+.gd-id { width: 800px; height: 504px; background: linear-gradient(135deg, #ffffff 0%, #eef4ff 100%); border-radius: 22px; }
+.gd-id .pill { position: absolute; left: 215px; top: 112px; width: 370px; height: 44px; border-radius: 22px; background: linear-gradient(#17398f, #0b2a6f); color: #fff; text-align: center; line-height: 44px; font-weight: 800; font-size: 25px; letter-spacing: .02em; }
+.gd-id .photo { position: absolute; left: 34px; top: 176px; width: 188px; height: 250px; border: 3px solid #12307f; border-radius: 12px; background: #1ea7ec center/cover no-repeat; overflow: hidden; display: flex; align-items: center; justify-content: center; color: rgba(255,255,255,.9); font-size: 13px; text-align: center; padding: 8px; }
+.gd-id .rows { position: absolute; left: 244px; top: 178px; width: 396px; }
+.gd-id .rows div { display: flex; height: 48px; align-items: center; font-size: 20px; }
+.gd-id .rows .k { width: 152px; flex: none; white-space: nowrap; color: #12307f; font-weight: 700; }
+.gd-id .rows .c { width: 16px; flex: none; color: #0f1f45; font-weight: 600; }
+.gd-id .rows .v { flex: 1; color: #0b1634; font-weight: 600; line-height: 1.1; }
+.gd-id .qr { position: absolute; left: 650px; top: 176px; width: 118px; height: 118px; border: 3px solid #12307f; border-radius: 6px 6px 0 0; background: #fff; padding: 4px; }
+.gd-id .qrl { position: absolute; left: 650px; top: 294px; width: 118px; height: 28px; background: #12307f; color: #fff; text-align: center; line-height: 28px; font-size: 13.5px; font-weight: 600; border-radius: 0 0 6px 6px; }
+.gd-id .sig { position: absolute; left: 600px; top: 352px; width: 172px; text-align: center; }
+.gd-id .sig .s { font-size: 44px; line-height: 48px; color: #12307f; white-space: nowrap; }
+.gd-id .sig .ln { height: 1.5px; background: #12307f; margin: 1px 0 4px; }
+.gd-id .sig b { font-size: 15px; font-weight: 600; color: #0b1634; }
+.gd-id .tag { position: absolute; left: 36px; right: 36px; top: 458px; color: #fff; font-family: 'Lora', Georgia, serif; font-style: italic; font-weight: 600; font-size: 20px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.gd-id .valid { position: absolute; left: 34px; top: 432px; font-size: 0; }
+
+/* ================= on-screen preview wrappers ================= */
+.gd-fit { position: relative; width: 100%; overflow: hidden; }
+.gd-fit > .gd-in { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+.gd-shadow { box-shadow: 0 6px 28px rgba(15, 35, 80, .18); }
+
+/* ---- utility fallbacks used by the admissions screens (the prebuilt tailwind.css does not contain them) ---- */
+.bg-amber-50 { background: #fffbeb } .bg-amber-100 { background: #fef3c7 } .text-amber-800 { color: #92400e }
+.bg-indigo-100 { background: #e0e7ff } .text-indigo-800 { color: #3730a3 }
+.bg-red-100 { background: #fee2e2 } .text-red-800 { color: #991b1b }
+.bg-teal-100 { background: #ccfbf1 } .text-teal-800 { color: #115e59 } .border-teal-200 { border-color: #99f6e4 }
+.bg-center { background-position: center } .bg-cover { background-size: cover }
+.gap-x-6 { column-gap: 1.5rem } .gap-y-2 { row-gap: .5rem } .h-32 { height: 8rem } .ml-2 { margin-left: .5rem } .ml-auto { margin-left: auto }
+.mt-0\.5 { margin-top: .125rem } .py-0\.5 { padding-top: .125rem; padding-bottom: .125rem } .opacity-70 { opacity: .7 }
