@@ -108,18 +108,23 @@
 
     function formatReply(text) {
         var html = escHtml(text);
+        var links = [];
         html = html.replace(
             /\[([^\]]+)\]\(((?:\/[a-z0-9/_-]*|https?:\/\/[^\s)]+))\)/gi,
             function(_, label, href) {
                 var ext = href.indexOf('http') === 0 ? ' target="_blank" rel="noopener"' : '';
-                return '<a href="' + href + '" class="gci-ai-link"' + ext + '>' + label + '</a>';
+                var idx = links.length;
+                links.push('<a href="' + href + '" class="gci-ai-link"' + ext + '>' + label + '</a>');
+                return '@@GCILINK' + idx + '@@';
             }
         );
+        html = html.replace(/`(\/[a-z0-9/_-]+)`/gi, '$1');
         html = html.replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>');
         html = html.replace(
-            /(^|[\s(>:"'])\/(center(?:\/[a-z0-9/_-]+)?|dashboard|my-courses|my-admission|my-certificates|my-fees|my-batch|my-downloads|my-internship|my-awards|mock-tests?|support|profile|course\/[a-z0-9-]+\/?|courses\/[a-z-]+\/?|courses\/?|free-courses\/?|admission|center-register|verify-certificate\/?|pdfs\/?|notes-and-pdfs\/?|live-classes\/?|services\/?|service\/[a-z0-9-]+\/?|about-us\/?|contact-us\/?|signup|login)/gi,
+            /(^|[\s(>:"'`])\/(center(?:\/[a-z0-9/_-]+)?|dashboard|my-courses|my-admission|my-certificates|my-fees|my-batch|my-downloads|my-internship|my-awards|mock-tests?|support|profile|course\/[a-z0-9-]+\/?|courses\/[a-z-]+\/?|courses\/?|free-courses\/?|admission|center-register|verify-certificate\/?|pdf\/[a-z0-9-]+\/?|pdfs\/?|notes-and-pdfs\/?|live-classes\/?|services\/?|service\/[a-z0-9-]+\/?|about-us\/?|contact-us\/?|signup|login)/gi,
             '$1<a href="/$2" class="gci-ai-link">/$2</a>'
         );
+        html = html.replace(/@@GCILINK(\d+)@@/g, function(_, i) { return links[+i] || ''; });
         html = html.replace(/(?:^|\n)[*-]\s+(.+)/g, '<br>• $1');
         html = html.replace(/\n/g, '<br>');
         return html.replace(/^<br>/, '');
